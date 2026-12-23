@@ -1,0 +1,5 @@
+site_name: "GIF Compression & Discord Size Limit Guide"
+nav:
+  - Overview: index.md
+theme:
+  name: readthedocs
